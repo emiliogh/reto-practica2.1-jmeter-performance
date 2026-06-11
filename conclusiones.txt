@@ -1,0 +1,11 @@
+CONCLUSIONES
+
+1. Se desarrolló satisfactoriamente un script de pruebas de carga utilizando Apache JMeter para evaluar el comportamiento de un servicio REST bajo concurrencia controlada.
+
+2. La prueba permitió simular 20 usuarios concurrentes ejecutando solicitudes de autenticación durante un período de 60 segundos.
+
+3. Durante la ejecución se obtuvo una tasa de error del 0%.
+
+4. El throughput alcanzado fue cercano a 40 transacciones por segundos.
+
+5. Los tiempos promedio de respuesta se mantuvieron dentro de rangos aceptables para el escenario planteado.
